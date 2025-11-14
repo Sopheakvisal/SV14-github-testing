@@ -1,0 +1,4 @@
+# put file name, . extension to ignore certain files and directories
+bin/
+obj/
+*.log
